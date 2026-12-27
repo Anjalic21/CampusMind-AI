@@ -1,0 +1,39 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# macOS metadata
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
+
+# Local runtime data (keep folder structure via .gitkeep)
+data/raw_pdfs/*
+!data/raw_pdfs/.gitkeep
+data/vector_store/*
+!data/vector_store/.gitkeep
+data/logs/*
+!data/logs/.gitkeep
+
+# Temporary atomic-write artifacts & exported logs
+*.tmp
+*.tmp.npy
+*.log
+campusmind_evaluation_logs*.csv
+
+# Local Hugging Face / cache directories (if stored locally)
+.cache/
+models/
+
+# Environment files
+.env
+.env.*

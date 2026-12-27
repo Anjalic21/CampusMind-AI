@@ -1,0 +1,25 @@
+# CampusMind AI — Local & Offline Dependencies
+# Install inside a Python virtual environment (macOS arm64 / Apple Silicon recommended).
+# No cloud LLM, OpenAI, or Gemini SDKs are included.
+
+# Web UI
+streamlit>=1.36.0
+
+# PDF text extraction (PyMuPDF)
+pymupdf>=1.24.0
+
+# Local embeddings (all-MiniLM-L6-v2); pulls torch, transformers, huggingface-hub
+sentence-transformers>=3.0.0
+
+# Local CPU vector similarity search is handled via NumPy (avoids macOS arm64
+# OpenMP libomp.dylib conflicts between PyTorch and faiss-cpu wheels).
+
+# Numerical operations & analytics logging
+numpy>=1.26.0
+pandas>=2.2.0
+
+# System RAM / CPU monitoring
+psutil>=5.9.0
+
+# Lightweight HTTP client for local Ollama REST API (http://127.0.0.1:11434 only)
+requests>=2.31.0
